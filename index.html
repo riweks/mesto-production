@@ -9,7 +9,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
     <link rel="icon" href="./assets/logo-C_QQpFK1.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="./assets/index-CBhjoOry.js"></script>
+    <script type="module" crossorigin src="./assets/index-Czz7cu99.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DKwl_nIp.css">
   </head>
   <body class="page">
@@ -53,6 +53,8 @@
                 placeholder="Имя"
                 minlength="2"
                 maxlength="40"
+                data-pattern="^[a-zA-Zа-яА-ЯёЁ\s-]+$"
+                data-pattern-message="Разрешены только латинские и кириллические буквы, дефис и пробелы"
                 required
               />
               <span class="popup__error" id="user-name-error"></span>
@@ -95,6 +97,8 @@
                 placeholder="Название"
                 minlength="2"
                 maxlength="30"
+                data-pattern="^[a-zA-Zа-яА-ЯёЁ\s-]+$"
+                data-pattern-message="Разрешены только латинские и кириллические буквы, дефис и пробелы"
                 required
               />
               <span class="popup__error" id="place-name-error"></span>
@@ -169,7 +173,7 @@
       <div class="popup popup_type_info">
         <div class="popup__content popup__content_content_info">
           <button type="button" class="popup__close"></button>
-          <h3 class="popup__title"></h3>
+          <h3 class="popup__title">Информация о карточке</h3>
           <dl class="popup__info"></dl>
 
           <h4 class="popup__text"></h4>
